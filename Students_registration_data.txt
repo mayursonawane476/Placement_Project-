@@ -1,0 +1,6 @@
+1$Tue 07/10/2025$pranit$pranit@$0987654321$Male$dd/mm/yyyy$IT$TE$asdfasd asdf$asdfads asdf
+2$Tue 07/10/2025$Mayur$asfsdfadfdf#@$0987654321$Male$dd/mm/yyyy$ETC$TE$adsfasdfadsfad  sad asdf $asdf asdf asd asfd af af af 
+3$Tue 14/10/2025$pranav$jsdf@$0987654321$Male$dd/mm/yyyy$Computer$TE$isuyf adss$sdkjfna s
+4$Wed 15/10/2025$Omkar$asdikfj$098765432$Male$dd/mm/yyyy$Computer$TE$asdfascasdvavv$sdfdfasdf
+5$Thu 27/11/2025$suraj mhaske$surajmhaske@gmail.com$9172675655$Male$dd/mm/yyyy$Computer$TE$full stack java$microsoft hackathon winner 1st
+6$Wed 11/02/2026$krushna$krushna@gmail.com$0987654321$Male$19/01/2005$ECE$TE$python$no

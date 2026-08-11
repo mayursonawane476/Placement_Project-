@@ -1,0 +1,8 @@
+1$1$1$05/11/2025$apti,logical round$Excellent$Qualified
+1$1$2$05/11/2025$apti,logical round$Better$not Qualified
+1$1$3$05/11/2025$apti, logical round$Excellent$Qualified
+1$1$4$05/11/2025$apti, logical round$Excellent$Qualified
+1$1$1$05/11/2025$coding round$Average$not Qualified
+1$1$3$05/11/2025$coding round$Excellent$Qualified
+1$1$4$05/11/2025$coding round$Better$not Qualified
+1$1$3$05/11/2025$hr  round $Excellent$Qualified
